@@ -1,0 +1,383 @@
+* {
+     margin: 0;
+    padding: 0;
+}
+
+html,
+body {
+    overflow-x: hidden;
+}
+
+img {
+    max-width: 100%;
+    height: auto;
+}
+
+#mot {
+    color: #6665B5;
+}
+
+#headings {
+    position: relative;
+    width: 300px;
+}
+
+#mot {
+    /* position: absolute;
+    bottom: 0; */
+    left: 30px;
+}
+
+#blog {
+    position: relative;
+    width: 300px;
+    top: 40%;
+    left: 40%;
+
+}
+
+/* #ob{
+    left: 30px;
+} */
+
+/* #man{
+    top: -60px;
+    left: 90px;
+} */
+.img {
+    width: 11rem;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+#circle {
+    margin-top: 140px;
+}
+
+#gallery {
+    position: relative;
+    margin-top: 30px;
+    width: 300px;
+}
+
+.card-text {
+    margin: 0;
+    padding: 0;
+}
+
+.card-text img {
+    display: block;
+    width: 100%;
+    margin: 0;
+    padding: 0;
+}
+
+#more-images {
+    background-color: #6665B5;
+    border: none;
+    color: #fff;
+    font-size: small;
+}
+
+#newsletter {
+    background: rgba(0, 0, 0, 0.7) url(/assets/IMG-20220720-WA0008\ 3.png);
+    background-size: cover;
+    height: 400px;
+    background-blend-mode: darken;
+
+}
+
+#logos {
+    border-radius: 50%;
+    padding: 10px;
+    max-width: 100%;
+    height: auto;
+}
+
+#imgdiv {
+    margin-top: 10px;
+    margin-left: 20px;
+}
+
+footer {
+    background: #6665B5;
+    margin-top: 5px;
+}
+
+
+.links-container {
+    display: flex;
+    align-items: center;
+}
+
+
+#img2 {
+    width: 11rem;
+    margin-left: 100px;
+    margin-top: -100px;
+}
+
+.nav-link {
+    color: purple !important;
+}
+
+.nav-link:hover {
+    text-decoration: underline;
+}
+
+#about {
+    background: #5C5BA3E5;
+    color: white;
+}
+
+#about-us:hover {
+    color: orange !important;
+}
+
+#home:hover {
+    color: orange !important;
+}
+
+#contact_us:hover {
+    color: orange !important;
+}
+
+#mgt:hover {
+     color: orange !important;
+}
+
+#owner {
+    color: #6665B5;
+}
+
+#founder {
+    color: #6665B5 !important;
+}
+
+#contact {
+    background: #5C5BA3E5;
+    color: white;
+}
+
+#intouch {
+    background: rgba(0, 0, 0, 0.7) url(/assets/Frame\ 86.png);
+    background-size: cover;
+    height: 765px;
+    background-blend-mode: darken;
+}
+
+#textarea {
+    height: 200px;
+}
+
+
+
+.contact-container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 50px;
+    padding: 5px !important;
+}
+
+.text-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2px;
+}
+
+.cell-icon {
+    margin-right: 0;
+}
+
+.chat {
+    background-image: url(/assets/Frame\ 86.png);
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+}
+
+.form-control {
+    padding: 30px;
+    font-size: 20px;
+}
+
+.custom-form {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+}
+
+
+.custom-form .btn {
+    /* align-self: flex-end
+    ; */
+    padding: 20px 70px;
+    margin: 20px;
+    border-color: #fff;
+    font-size: 20px;
+}
+
+@media (min-width: 1200px){
+    .cell-icon {
+        margin-right: 20px;
+    }
+    
+}
+
+
+
+/* #button {
+    border-radius: 0 50px 50px 0;
+    top: 3px;
+    right: 235px;
+    padding: 20px;
+} */
+
+
+.contact-input{
+    background-color: transparent;
+}
+.contact-input::placeholder{
+    color: #fff;
+}
+.contact-input:focus{
+    background-color: transparent;
+    color: #fff;
+
+}
+
+/* #fly{
+    font-size: 30px;
+} */
+
+.search-bar{
+    width: 100%;
+    max-width: 500px;
+    background: rgba(255, 255, 255, 0.2);
+    display: flex;
+    align-items: center;
+    border-radius: 60px;
+    padding: 5px 5px;
+}
+
+.search-bar input{
+    background: transparent;
+    flex: 1;
+    border: 0;
+    outline: none;
+    padding: 5px 10px;
+    font-size: 20px;
+    color: #cac7ff;
+
+}
+::placeholder{
+    color: #fff;
+    margin-left: 20px;
+}
+
+.search-bar button img{
+ width: 40px;
+ border-radius:10px 0 0  ;
+
+}
+
+.search-bar button{
+    border: 0;
+    width: 70px;
+    height: 70px;
+    background: orange;
+    cursor: pointer;
+   
+}
+
+#map {
+    background: rgba(0, 0, 0, 0.7) url(/Map.png);
+    background-size: cover;
+    height: 400px;
+   margin: 20px 0 20px 0;
+}
+
+#card1 {
+    background: rgba(0, 0, 0, 0.7);
+    background-size: cover;
+    height: 100px;
+    background-blend-mode: darken;
+    top: 490px;
+    color: #fff;
+}
+.human{
+    font-size: 2rem;
+}
+.msg{
+     font-size: 2rem;   
+}
+.date{
+    font-size: 2rem;
+}
+
+@media (max-width: 576px) {
+    .col-12.col-sm-7 .card {
+        max-width: 22rem;
+    }
+    #card1 {
+        position: absolute;
+        width: 100%;
+        top: 15rem;
+        background: rgba(0, 0, 0, 0.7);
+    }
+}
+
+#cardA{
+    height:50px;
+}
+
+.fixed-img{
+    height: 400px;
+    object-fit: cover;
+}
+
+#backbtn{
+    width: 100px;
+ border-radius: 5px;
+ background: #6665B5;
+ color: #fff;
+ border: none;
+}
+
+/* here */
+.hero {
+  height: 80vh;
+  background-image: url('/assets/ceromony.png'); /* replace with your path */
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+}
+
+#card2 {
+    background: rgba(0, 0, 0, 0.7);
+    background-size: cover;
+    height: 100px;
+    background-blend-mode: darken;
+    top: 830px;
+    color: #fff;
+}
+
+@media(min-width: 768px) and (max-width: 991px){
+    .hero {
+    height: 80vh;
+    padding: 1rem;
+  }
+}
+
+@media(min-width: 768px) and (max-width: 1280px){
+    .col-12.col-sm-7 .card {
+        max-width: 22rem;
+    }
+    #card1 {
+        position: absolute;
+        width: 100%;
+        top: 20rem;
+        background: rgba(0, 0, 0, 0.7);
+    }
+}
